@@ -1,0 +1,40 @@
+---
+title: 1. Single file
+layout: page
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dog Classifier</title>
+  <meta name="description" content="Dog vs Cat Classifier">
+</head>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dog Classifier</title>
+  <meta name="description" content="Dog vs Cat Classifier">
+  
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@gradio/client@1.8.1/dist/index.min.js"></script>
+</head>
+<body>
+    <h1>Dog vs Cat Classifier</h1>
+    
+    <label for="image-file">Upload a picture of a dog or a cat:</label>
+    <input type="file" id="image-file" name="image-file" capture="environment" accept="image/*">
+    
+    <br><br>
+    <button id="submit-btn" disabled style="padding: 8px 16px; font-size: 16px; cursor: pointer;">Classify Image</button>
+    
+    <br><br>
+    <div>
+        <img id="image-preview" src="DogProfile.svg" width="400">
+        <p id="prediction-text">Upload an image and click Classify...</p>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
