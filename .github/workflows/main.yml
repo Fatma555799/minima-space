@@ -28,7 +28,7 @@ jobs:
           python -c "
           from huggingface_hub import snapshot_download
           snapshot_download(
-              repo_id='fatma/minima',
+              repo_id='Fatma23457/minima',
               repo_type='space', # غيريها لـ 'dataset' أو 'space' حسب نوع الريبو
               local_dir='.',
               ignore_patterns=['*.msgpack', '*.h5'] # اختياري لاستبعاد ملفات مش محتاجاها
